@@ -95,7 +95,13 @@ class _Source:
             if not path.exists():
                 raise http.NotFound(f"{url} (not in the archive)")
             return path.read_bytes()
-        body = http.get(url, cache=cache)
+        kept = self.archive / path.name
+        if cache and kept.exists():
+            # pages that no longer change (past senator lists, old profiles)
+            # come from the previous archive instead of senat.cz
+            body = kept.read_bytes()
+        else:
+            body = http.get(url, cache=cache)
         path.write_bytes(body)
         return body
 
@@ -173,8 +179,11 @@ def senators_in_term(days: int = 800, step: int = 14) -> list[tuple[str, str]]:
     caller drops those without votes in the term."""
     today = _src.today
     out: dict[str, str] = dict(current_senators())
-    for back in range(step, days + 1, step):
-        for pid, name in current_senators(today - timedelta(days=back)):
+    # sample on a fixed calendar grid (not "today minus n"), so the same past
+    # days recur from run to run and their lists come from the archive
+    last = today - timedelta(days=today.toordinal() % step or step)
+    for back in range(0, days - step + 1, step):
+        for pid, name in current_senators(last - timedelta(days=back)):
             out.setdefault(pid, name)
     return list(out.items())
 
