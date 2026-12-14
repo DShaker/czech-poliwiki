@@ -208,3 +208,64 @@ def test_ep_motion_and_procedure():
     assert not ep.is_whole_text({"referenceText": {"en": "Motion for a resolution, § 4"}})
     assert not ep.is_whole_text({"referenceText": {"cs": "pn. 3"}}) and not ep.is_whole_text({})
     assert ep.motion({"referenceText": {"cs": "§ 9"}, "responsible_organization_label": {"cs": "původní znění"}}) == "§ 9 (původní znění)"
+
+
+BLOCK_PAGE = (b"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. "
+              b"Please consult with your administrator.<br><br>Your support ID is: <4260162835386270549><br><br>"
+              b"<a href='javascript:history.back();'>[Go Back]</body></html>")
+
+
+def test_http_firewall_page_raises_and_is_not_cached(monkeypatch, tmp_path):
+    import io
+    from poliwiki import http
+
+    monkeypatch.setattr(http.urllib.request, "urlopen", lambda req, timeout: io.BytesIO(BLOCK_PAGE))
+    monkeypatch.setattr(http, "CACHE_DIR", tmp_path)
+    with pytest.raises(http.Blocked, match="support ID 4260162835386270549"):
+        http.get("https://www.senat.cz/senatori/index.php?lng=cz&par_2=2")
+    assert not list(tmp_path.iterdir())
+    # a block page stored by an older version is dropped and fetched again
+    url = "https://www.senat.cz/x"
+    (tmp_path / http.hashlib.sha1(url.encode()).hexdigest()).write_bytes(BLOCK_PAGE)
+    monkeypatch.setattr(http.urllib.request, "urlopen", lambda req, timeout: io.BytesIO(b"<rss/>"))
+    assert http.get(url) == b"<rss/>"
+
+
+def test_senat_archive_records_live_run_and_replays_it(monkeypatch, tmp_path):
+    from datetime import date
+    from poliwiki import http
+    archive = tmp_path / "senat-archive"
+    pages = {"https://www.senat.cz/a": b"A", "https://www.senat.cz/b": b"B"}
+    monkeypatch.setattr(http, "get", lambda url, cache=True: pages[url])
+    live = senat._Source(archive=archive)
+    assert live.get("https://www.senat.cz/a", cache=False) == b"A"
+    live.get("https://www.senat.cz/b", cache=True)
+    assert not archive.exists()  # only a complete run replaces the archive
+    live.commit()
+
+    def blocked(url, cache=True):
+        raise http.Blocked(url)
+    monkeypatch.setattr(http, "get", blocked)
+    replay = senat._Source(offline=True, archive=archive)
+    assert replay.today == date.today()
+    assert replay.get("https://www.senat.cz/a", cache=False) == b"A"
+    with pytest.raises(http.NotFound):
+        replay.get("https://www.senat.cz/c", cache=False)
+
+
+def test_senat_unreachable_is_recorded_and_shown_on_site(monkeypatch, tmp_path, conn):
+    from poliwiki import http, site
+
+    def blocked(url, cache=True):
+        raise http.Blocked(url)
+    monkeypatch.setattr(http, "get", blocked)
+    monkeypatch.setattr(senat, "ARCHIVE", tmp_path / "senat-archive")
+    with pytest.raises(http.Blocked):
+        senat.ingest(conn, tmp_path)
+    assert conn.execute("SELECT detail FROM ingest_run WHERE source='senat'").fetchone()[0].startswith("FAILED")
+    assert "nejsou k dispozici" in site.senat_note(conn)
+    with pytest.raises(SystemExit, match="no senat.cz archive"):
+        senat.ingest(conn, tmp_path, offline=True)
+    conn.execute("INSERT INTO ingest_run (source, started_at, detail) VALUES"
+                 " ('senat16', 'x', '81 senators, 10 vote events, 800 individual votes; archive as of 2026-11-19')")
+    assert site.senat_note(conn).startswith("Data Senátu k 19. 11. 2026")

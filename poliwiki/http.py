@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import re
 import time
 import urllib.error
 import urllib.request
@@ -24,6 +25,22 @@ class NotFound(Exception):
     pass
 
 
+class Blocked(Exception):
+    """The site's firewall rejected the request (an HTML "Request Rejected"
+    page served with status 200). Retrying does not help; never cached."""
+
+
+# F5 BIG-IP ASM block page, used by senat.cz
+_BLOCK_MARKER = b"<title>Request Rejected</title>"
+
+
+def _check_blocked(url: str, body: bytes) -> None:
+    if len(body) < 2000 and _BLOCK_MARKER in body:
+        m = re.search(rb"support ID is: <?(\d+)", body)
+        ref = f" (support ID {m.group(1).decode()})" if m else ""
+        raise Blocked(f"{urlsplit(url).netloc} rejected the request for {url}{ref}")
+
+
 def _throttle(host: str) -> None:
     wait = _last.get(host, 0.0) + MIN_INTERVAL - time.monotonic()
     if wait > 0:
@@ -41,7 +58,12 @@ def _retry_after(e: urllib.error.HTTPError, default: float) -> float:
 def get(url: str, *, retries: int = 8, timeout: int = 120, cache: bool = True) -> bytes:
     path = CACHE_DIR / hashlib.sha1(url.encode()).hexdigest()
     if cache and path.exists():
-        return path.read_bytes()
+        body = path.read_bytes()
+        try:
+            _check_blocked(url, body)
+            return body
+        except Blocked:  # stored by an older version: drop it and fetch again
+            path.unlink()
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     host = urlsplit(url).netloc
     delay = 2.0
@@ -65,6 +87,7 @@ def get(url: str, *, retries: int = 8, timeout: int = 120, cache: bool = True) -
                 raise
         time.sleep(wait)
         delay = min(delay * 2, MAX_WAIT)
+    _check_blocked(url, body)
     if cache:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(body)

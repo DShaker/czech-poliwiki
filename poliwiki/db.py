@@ -144,14 +144,20 @@ class Run:
         self.conn, self.source, self.detail = conn, source, ""
 
     def __enter__(self):
-        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        self.started = datetime.now(timezone.utc).isoformat(timespec="seconds")
         self.id = self.conn.execute(
-            "INSERT INTO ingest_run (source, started_at) VALUES (?, ?)", (self.source, now)
+            "INSERT INTO ingest_run (source, started_at) VALUES (?, ?)", (self.source, self.started)
         ).lastrowid
         return self
 
     def __exit__(self, exc_type, exc, tb):
         now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        if exc is not None:
+            # keep half-ingested rows out (a retry or replay starts clean), but record the failure
+            self.conn.rollback()
+            self.id = self.conn.execute(
+                "INSERT INTO ingest_run (source, started_at) VALUES (?, ?)", (self.source, self.started)
+            ).lastrowid
         detail = self.detail if exc is None else f"FAILED: {exc!r}"
         self.conn.execute(
             "UPDATE ingest_run SET finished_at=?, detail=? WHERE id=?", (now, detail, self.id)
