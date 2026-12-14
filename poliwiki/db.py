@@ -155,9 +155,10 @@ class Run:
         if exc is not None:
             # keep half-ingested rows out (a retry or replay starts clean), but record the failure
             self.conn.rollback()
-            self.id = self.conn.execute(
-                "INSERT INTO ingest_run (source, started_at) VALUES (?, ?)", (self.source, self.started)
-            ).lastrowid
+            if not self.conn.execute("SELECT 1 FROM ingest_run WHERE id=?", (self.id,)).fetchone():
+                self.id = self.conn.execute(
+                    "INSERT INTO ingest_run (source, started_at) VALUES (?, ?)", (self.source, self.started)
+                ).lastrowid
         detail = self.detail if exc is None else f"FAILED: {exc!r}"
         self.conn.execute(
             "UPDATE ingest_run SET finished_at=?, detail=? WHERE id=?", (now, detail, self.id)

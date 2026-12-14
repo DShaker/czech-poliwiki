@@ -292,3 +292,33 @@ def test_senator_list_samples_recur_between_days(monkeypatch):
     a, b = (set(v[1:]) for v in asked.values())
     assert len(a) == 57 and len(a - b) <= 1  # one day later, at most one new sample date
     assert all(d < date(2026, 12, 14) for d in a) and min(a) >= date(2026, 12, 14) - timedelta(days=800)
+
+
+def test_ep_decision_method_may_be_a_list():
+    from poliwiki.sources import ep
+    assert ep.is_rollcall({"decision_method": "def/ep-decision-methods/VOTE_ELECTRONIC_ROLLCALL"})
+    assert ep.is_rollcall({"decision_method": ["def/ep-decision-methods/VOTE_ELECTRONIC_ROLLCALL",
+                                               "def/ep-decision-methods/VOTE_ELECTRONIC"]})
+    assert not ep.is_rollcall({"decision_method": ["def/ep-decision-methods/VOTE_SHOW_OF_HANDS"]})
+    assert not ep.is_rollcall({})
+    assert ep._first(["def/ep-statuses/ADOPTED"]) == "def/ep-statuses/ADOPTED" and ep._first(None) == ""
+
+
+def test_ep_bad_meeting_is_skipped_and_reported(monkeypatch, conn):
+    from poliwiki.sources import ep
+    meetings = [{"activity_id": f"MTG-PL-2026-11-{d}", "activity_date": f"2026-11-{d}"} for d in (23, 24)]
+    monkeypatch.setattr(ep, "TERM_YEARS", {10: [2026]})
+    monkeypatch.setattr(ep, "_get", lambda path, cache=True, **kw: meetings if path == "meetings" else [])
+
+    def fake_meeting(conn, term, mtg, meps, cz, cache):
+        conn.execute("INSERT INTO vote_event (id, chamber, term, date) VALUES (?, 'ep', '10', ?)",
+                     (mtg["activity_id"], mtg["activity_date"]))
+        if mtg["activity_id"].endswith("23"):
+            raise AttributeError("'list' object has no attribute 'endswith'")
+        return 1
+    monkeypatch.setattr(ep, "_ingest_meeting", fake_meeting)
+    monkeypatch.setattr(ep, "ingest_meps", lambda conn, term: {})
+    with pytest.raises(RuntimeError, match="1 EP meeting.*MTG-PL-2026-11-23"):
+        ep.ingest(conn, 10)
+    assert [r[0] for r in conn.execute("SELECT id FROM vote_event")] == ["MTG-PL-2026-11-24"]
+    assert conn.execute("SELECT detail FROM ingest_run").fetchone()[0].startswith("FAILED")
