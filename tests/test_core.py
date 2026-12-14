@@ -246,6 +246,15 @@ def test_senat_archive_records_live_run_and_replays_it(monkeypatch, tmp_path):
     def blocked(url, cache=True):
         raise http.Blocked(url)
     monkeypatch.setattr(http, "get", blocked)
+    # the next live run takes unchanging pages from the archive, fetches the rest
+    fetched = []
+    monkeypatch.setattr(http, "get", lambda url, cache=True: fetched.append(url) or pages[url])
+    again = senat._Source(archive=archive)
+    again.get("https://www.senat.cz/a", cache=False)
+    again.get("https://www.senat.cz/b", cache=True)
+    assert fetched == ["https://www.senat.cz/a"]
+    again.commit()
+    monkeypatch.setattr(http, "get", blocked)
     replay = senat._Source(offline=True, archive=archive)
     assert replay.today == date.today()
     assert replay.get("https://www.senat.cz/a", cache=False) == b"A"
@@ -269,3 +278,17 @@ def test_senat_unreachable_is_recorded_and_shown_on_site(monkeypatch, tmp_path, 
     conn.execute("INSERT INTO ingest_run (source, started_at, detail) VALUES"
                  " ('senat16', 'x', '81 senators, 10 vote events, 800 individual votes; archive as of 2026-11-19')")
     assert site.senat_note(conn).startswith("Data Senátu k 19. 11. 2026")
+
+
+def test_senator_list_samples_recur_between_days(monkeypatch):
+    from datetime import date, timedelta
+    asked = {}
+    for day in (date(2026, 12, 14), date(2026, 12, 15)):
+        senat._src = type("S", (), {"today": day})()
+        seen = []
+        monkeypatch.setattr(senat, "current_senators", lambda on=None: seen.append(on) or [])
+        senat.senators_in_term()
+        asked[day] = seen
+    a, b = (set(v[1:]) for v in asked.values())
+    assert len(a) == 57 and len(a - b) <= 1  # one day later, at most one new sample date
+    assert all(d < date(2026, 12, 14) for d in a) and min(a) >= date(2026, 12, 14) - timedelta(days=800)

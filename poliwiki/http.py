@@ -14,6 +14,8 @@ from urllib.parse import urlsplit
 USER_AGENT = "czech-poliwiki/0.1 (+https://github.com/DShaker/czech-poliwiki)"
 CACHE_DIR = Path("data/cache")
 MIN_INTERVAL = 0.25          # seconds between requests to the same host
+# slower for hosts that serve HTML pages to people (senat.cz blocks automated traffic)
+HOST_INTERVAL = {"www.senat.cz": 1.0}
 MAX_WAIT = 300.0             # longest single wait on 429/503
 _last: dict[str, float] = {}
 
@@ -42,7 +44,7 @@ def _check_blocked(url: str, body: bytes) -> None:
 
 
 def _throttle(host: str) -> None:
-    wait = _last.get(host, 0.0) + MIN_INTERVAL - time.monotonic()
+    wait = _last.get(host, 0.0) + HOST_INTERVAL.get(host, MIN_INTERVAL) - time.monotonic()
     if wait > 0:
         time.sleep(wait)
     _last[host] = time.monotonic()
