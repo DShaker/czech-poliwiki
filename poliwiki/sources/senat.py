@@ -7,12 +7,20 @@ clubs type 90). Votes come from senat.cz's official per-senator RSS feed
 took part in with their option and the result. The vote database pages under
 /xqw/xervlet/ are not used: they are behind a firewall that rejects
 non-browser clients.
+
+Every senat.cz response a run reads is also kept in an archive
+(data/senat-archive, with the fetch date in FETCHED_AT). Since November 2026
+senat.cz rejects all requests from GitHub Actions; `ingest(offline=True)`
+then replays the last archived run, as of its fetch date, so the Senate
+stays on the site with its true "as of" date instead of disappearing.
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import logging
 import re
+import shutil
 import sqlite3
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -38,6 +46,7 @@ OPTIONS = {"pro": "yes", "proti": "no", "zdržel se": "abstain", "zdržela se": 
            "nehlasovala": "not_voting", "omluven": "excused", "omluvena": "excused"}
 OUTCOMES = {"Návrh byl přijat": "passed", "Návrh byl zamítnut": "rejected", "Zmatečné hlasování": "void"}
 DESC_RE = re.compile(r"^\s*(\d+)\s+-\s+(.*)\s+-\s+([^;-]+?)\s*;\s*Senát odhlasoval:\s*(.*?)\s*$", re.S)
+ARCHIVE = Path("data/senat-archive")
 PRINT_RE = re.compile(r"^(N\s+)?\d+/\d+$")
 
 # Motion names in the feed are abbreviated; spell out the ones that are not plain words.
@@ -61,14 +70,66 @@ def motion_label(m: str) -> str:
     return MOTION_LABEL.get(m, m)
 
 
+class _Source:
+    """senat.cz access for one run: live (recording every response into a
+    fresh archive) or offline (replaying the archive as of its fetch date)."""
+
+    def __init__(self, offline: bool = False, archive: Path | None = None):
+        self.offline = offline
+        self.archive = archive = archive or ARCHIVE
+        if offline:
+            stamp = archive / "FETCHED_AT"
+            if not stamp.exists():
+                raise SystemExit(f"no senat.cz archive in {archive}: nothing to replay")
+            self.today = date.fromisoformat(stamp.read_text().strip()[:10])
+            self.dir = archive
+        else:
+            self.today = date.today()
+            self.dir = archive.with_name(archive.name + ".new")
+            shutil.rmtree(self.dir, ignore_errors=True)
+            self.dir.mkdir(parents=True)
+
+    def get(self, url: str, cache: bool) -> bytes:
+        path = self.dir / hashlib.sha1(url.encode()).hexdigest()
+        if self.offline:
+            if not path.exists():
+                raise http.NotFound(f"{url} (not in the archive)")
+            return path.read_bytes()
+        body = http.get(url, cache=cache)
+        path.write_bytes(body)
+        return body
+
+    def commit(self) -> None:
+        """After a complete live run, the new archive replaces the old one."""
+        if self.offline:
+            return
+        (self.dir / "FETCHED_AT").write_text(self.today.isoformat() + "\n")
+        shutil.rmtree(self.archive, ignore_errors=True)
+        self.dir.rename(self.archive)
+
+
+_src: _Source  # set by ingest(); the fetch helpers below read through it
+
+
 def current_term() -> int:
-    """The Senate term (funkční období) senat.cz currently shows, e.g. 15."""
-    page = http.get(f"{SENAT}/senatori/index.php?lng=cz&par_2=2", cache=False).decode("utf-8", "replace")
-    return max(int(t) for t in re.findall(r"[?&](?:amp;)?O=(\d+)", page))
+    """The Senate term (funkční období) senat.cz currently shows, e.g. 16."""
+    page = _src.get(f"{SENAT}/senatori/index.php?lng=cz&par_2=2", cache=False).decode("utf-8", "replace")
+    terms = [int(t) for t in re.findall(r"[?&](?:amp;)?O=(\d+)", page)]
+    if not terms:
+        raise RuntimeError(f"senat.cz senator list has no term links (page layout changed?): {page[:200]!r}")
+    return max(terms)
 
 
-def ingest(conn: sqlite3.Connection, psp_raw: str | Path, term: int | None = None, refresh: bool = True) -> None:
-    term = term or current_term()
+def ingest(conn: sqlite3.Connection, psp_raw: str | Path, term: int | None = None, refresh: bool = True,
+           offline: bool = False) -> None:
+    global _src
+    _src = _Source(offline)
+    if offline:
+        log.warning("senat.cz offline: replaying the archive fetched on %s", _src.today)
+        refresh = False
+    with Run(conn, "senat") as run:  # records the failure when senat.cz cannot be read at all
+        term = term or current_term()
+        run.detail = f"term {term}"
     with Run(conn, f"senat{term}") as run:
         d = PspData(psp_raw, "2025")  # any term: only organy/osoby/zarazeni are used
         # everyone who sat at any point of the term, including senators who
@@ -90,7 +151,10 @@ def ingest(conn: sqlite3.Connection, psp_raw: str | Path, term: int | None = Non
         conn.commit()
         total = conn.execute("SELECT count(*) FROM vote_event WHERE chamber='senat' AND term=?", (str(term),)).fetchone()[0]
         run.detail = f"{len(senators)} senators, {total} vote events, {n_votes} individual votes"
+        if offline:
+            run.detail += f"; archive as of {_src.today}"
         log.info("Senát %s: %s", term, run.detail)
+    _src.commit()
 
 
 def current_senators(on: date | None = None) -> list[tuple[str, str]]:
@@ -99,7 +163,7 @@ def current_senators(on: date | None = None) -> list[tuple[str, str]]:
     if on:
         url += f"&ke_dni={on.day}.{on.month}.{on.year}"
     # past dates never change; today's list does
-    page = http.get(url, cache=on is not None and on < date.today()).decode("utf-8", "replace")
+    page = _src.get(url, cache=on is not None and on < _src.today).decode("utf-8", "replace")
     return parse_list(page)
 
 
@@ -107,7 +171,7 @@ def senators_in_term(days: int = 800, step: int = 14) -> list[tuple[str, str]]:
     """Union of the senator lists sampled every `step` days over the last `days`
     days (a Senate term is two years). Covers senators who left mid-term; the
     caller drops those without votes in the term."""
-    today = date.today()
+    today = _src.today
     out: dict[str, str] = dict(current_senators())
     for back in range(step, days + 1, step):
         for pid, name in current_senators(today - timedelta(days=back)):
@@ -208,7 +272,7 @@ def parse_profile(page: str) -> dict:
 def _profile_rows(conn, person_id: int, pid_web: str, term: int, on: date) -> None:
     url = f"{SENAT}/senatori/index.php?lng=cz&ke_dni={on.day}.{on.month}.{on.year}&O={term}&par_3={pid_web}"
     # a profile as of a day more than a month back no longer changes
-    page = http.get(url, cache=(date.today() - on).days > 31).decode("utf-8", "replace")
+    page = _src.get(url, cache=(_src.today - on).days > 31).decode("utf-8", "replace")
     p = parse_profile(page)
     if not p.get("start"):
         log.warning("senator %s: no mandate on profile page", pid_web)
@@ -219,9 +283,9 @@ def _profile_rows(conn, person_id: int, pid_web: str, term: int, on: date) -> No
         (person_id, "senat", str(term), p["start"], p.get("end"),
          f"obvod {p['district']}" if p.get("district") else None, f"senat:{pid_web}"),
     )
-    if not p.get("party") and (not p.get("end") or p["end"] >= date.today().isoformat()):
+    if not p.get("party") and (not p.get("end") or p["end"] >= _src.today.isoformat()):
         # profiles "as of" a past day leave out the party; the current profile has it
-        now = parse_profile(http.get(f"{SENAT}/senatori/index.php?lng=cz&par_3={pid_web}", cache=False)
+        now = parse_profile(_src.get(f"{SENAT}/senatori/index.php?lng=cz&par_3={pid_web}", cache=False)
                             .decode("utf-8", "replace"))
         if now.get("start") == p["start"]:
             p["party"] = now.get("party")
@@ -276,7 +340,7 @@ def fetch_feed(pid_web: str, refresh: bool) -> list[dict] | None:
     url = f"{SENAT}/senatori/hlasovani_rss.php?pid={pid_web}"
     for attempt in range(3):
         try:
-            return list(parse_feed(http.get(url, cache=not refresh and attempt == 0)))
+            return list(parse_feed(_src.get(url, cache=not refresh and attempt == 0)))
         except ET.ParseError as e:  # truncated transfer: fetch again
             log.warning("feed %s unreadable (%s), attempt %d", pid_web, e, attempt + 1)
         except http.NotFound:

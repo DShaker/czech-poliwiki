@@ -26,6 +26,8 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 150
+    outputs:
+      failed: ${{ steps.ingest.outputs.failed }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
@@ -47,19 +49,61 @@ jobs:
           path: data/cache
           key: http-${{ steps.month.outputs.month }}-${{ github.run_id }}
           restore-keys: http-${{ steps.month.outputs.month }}-
+      # Last complete senat.cz run, replayed when senat.cz cannot be reached
+      # (it has rejected all requests from GitHub Actions since 20 Nov 2026).
+      - uses: actions/cache/restore@v6
+        with:
+          path: data/senat-archive
+          key: senat-archive-${{ github.run_id }}
+          restore-keys: senat-archive-
+      # One source failing does not stop the others or the deploy: the failure
+      # is annotated here, and the "report" job below fails the run so it
+      # still shows red. Each failed source is listed in the job summary.
       - name: Ingest
+        id: ingest
         run: |
           cat data/raw/FETCHED_AT
-          python -m poliwiki psp --term 2021
-          python -m poliwiki psp --term 2025
-          python -m poliwiki senat
-          python -m poliwiki ep --term 10
-          python -m poliwiki photos
+          failed=()
+          source_step() {  # name, command...
+            local name=$1; shift
+            if ! "$@"; then
+              failed+=("$name")
+              echo "::error title=$name ingest failed::$name could not be refreshed; see the log above. The site is built without its fresh data."
+            fi
+          }
+          source_step psp2021 python -m poliwiki psp --term 2021
+          source_step psp2025 python -m poliwiki psp --term 2025
+          senat_fresh=
+          if python -m poliwiki senat; then
+            senat_fresh=true
+            echo "senat_fresh=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error title=senat.cz unreachable::Live Senate ingest failed; replaying the last archived senat.cz run instead."
+            failed+=("senat (live)")
+            source_step "senat (archive)" python -m poliwiki senat --offline
+          fi
+          source_step ep10 python -m poliwiki ep --term 10
+          source_step photos python -m poliwiki photos
+          {
+            echo "### Ingest"
+            if [ ${#failed[@]} -eq 0 ]; then echo "All sources refreshed."; else
+              echo "Failed: ${failed[*]}"
+              if [ -z "${senat_fresh:-}" ] && [ -f data/senat-archive/FETCHED_AT ]; then
+                echo ""; echo "Senate data replayed from the archive fetched $(cat data/senat-archive/FETCHED_AT)"
+              fi
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "failed=${failed[*]}" >> "$GITHUB_OUTPUT"
       - uses: actions/cache/save@v6
         if: always()
         with:
           path: data/cache
           key: http-${{ steps.month.outputs.month }}-${{ github.run_id }}
+      - uses: actions/cache/save@v6
+        if: steps.ingest.outputs.senat_fresh == 'true'
+        with:
+          path: data/senat-archive
+          key: senat-archive-${{ github.run_id }}
       - name: Spectrum and site
         env:
           # GoatCounter site code (repo variable, default dshaker01) and a
@@ -87,3 +131,14 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # The site was deployed with what could be fetched; fail the run if any
+  # source could not be refreshed, so the problem stays visible.
+  report:
+    needs: [build, deploy]
+    if: needs.build.outputs.failed != ''
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Sources not refreshed: ${{ needs.build.outputs.failed }}"
+          exit 1

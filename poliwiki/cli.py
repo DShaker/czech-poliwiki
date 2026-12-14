@@ -25,6 +25,8 @@ def main(argv=None) -> None:
     sen.add_argument("--psp-raw", default="data/raw/psp", help="psp.cz zips (identities, clubs)")
     sen.add_argument("--term", type=int, help="Senate term; default: the one senat.cz shows now")
     sen.add_argument("--cached", action="store_true", help="reuse cached RSS feeds")
+    sen.add_argument("--offline", action="store_true",
+                     help="replay the last archived senat.cz run (data/senat-archive) instead of fetching")
 
     sub.add_parser("photos", help="complete psp.cz photo credits with the author from each image")
     sub.add_parser("spectrum", help="fit ideal points for every chamber and term")
@@ -45,7 +47,7 @@ def main(argv=None) -> None:
         m.ingest(conn, a.raw, a.term)
     elif a.cmd == "senat":
         from .sources import senat as m
-        m.ingest(conn, a.psp_raw, a.term, refresh=not a.cached)
+        m.ingest(conn, a.psp_raw, a.term, refresh=not a.cached, offline=a.offline)
     elif a.cmd == "photos":
         from . import photos
         photos.credit_psp(conn)

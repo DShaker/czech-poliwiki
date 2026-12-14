@@ -272,6 +272,8 @@ NAV = (("politici", "index.html", "Politici"), ("strany", "strany/index.html", "
 def page(title: str, body: str, depth: int, description: str = "", nav: str = "politici") -> str:
     up = "../" * depth
     updated = f"Stav dat k {fmt_date(UPDATED)}." if UPDATED else ""
+    if SENAT_NOTE:
+        updated += " " + SENAT_NOTE
     cur = ' aria-current="page"'
     links = "".join(f'<a href="{up}{href}"{cur if key == nav else ""}>{label}</a>' for key, href, label in NAV)
     return f"""<!doctype html>
@@ -381,8 +383,24 @@ def scatter_chart(points, names, links) -> str:
 
 # ---------------------------------------------------------------- build
 
+SENAT_NOTE = ""
+
+
+def senat_note(conn: sqlite3.Connection) -> str:
+    """Footer note when this build's Senate data is not fresh from senat.cz."""
+    runs = conn.execute("SELECT detail FROM ingest_run WHERE source LIKE 'senat%' ORDER BY id").fetchall()
+    ok = [d for d, in runs if d and not d.startswith("FAILED")]
+    if not runs:
+        return ""
+    if not ok:
+        return "Data Senátu nejsou k dispozici: senat.cz odmítl automatické stažení."
+    if m := re.search(r"archive as of (\d{4}-\d\d-\d\d)", ok[-1]):
+        return f"Data Senátu k {fmt_date(m.group(1))} (senat.cz nyní odmítá automatické stažení)."
+    return ""
+
+
 def build(conn: sqlite3.Connection, out: str | Path, visits_file: str | Path = visits.DEFAULT_FILE) -> None:
-    global UPDATED
+    global UPDATED, SENAT_NOTE
     last = conn.execute("SELECT max(finished_at) FROM ingest_run").fetchone()[0]
     CLUB_ABBR.clear()
     for ch, name, abbr in conn.execute(
@@ -390,6 +408,7 @@ def build(conn: sqlite3.Connection, out: str | Path, visits_file: str | Path = v
             " ORDER BY coalesce(start_date, '9999')"):
         CLUB_ABBR[(ch, name)] = abbr
     UPDATED = last[:10] if last else None
+    SENAT_NOTE = senat_note(conn)
     out = Path(out)
     if out.exists():
         shutil.rmtree(out)
