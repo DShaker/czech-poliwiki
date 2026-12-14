@@ -1,0 +1,14 @@
+name: probe-senat (temporary)
+on:
+  push:
+    branches: [claude/project-thread-v64bjt]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "/" "/senatori/index.php?lng=cz&par_2=2" "/senatori/hlasovani_rss.php?pid=339" "/senatori/index.php?lng=cz&par_3=339"; do
+            echo "== $u"
+            curl -s -m 60 -A "czech-poliwiki/0.1 (+https://github.com/DShaker/czech-poliwiki)" -o out.html -w "%{http_code} %{size_download}\n" "https://www.senat.cz$u" || echo curl-failed
+            head -c 300 out.html; echo
+          done
