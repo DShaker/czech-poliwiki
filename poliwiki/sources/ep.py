@@ -26,6 +26,19 @@ PHOTO_CREDIT = "© Evropská unie – zdroj: Evropský parlament"
 OUTCOME = {"ADOPTED": "passed", "REJECTED": "rejected"}
 
 
+def _first(v) -> str:
+    """A field the API usually gives as one string but sometimes as a list."""
+    if isinstance(v, list):
+        return next((x for x in v if isinstance(x, str)), "")
+    return v or ""
+
+
+def is_rollcall(dec: dict) -> bool:
+    # one decision of MTG-PL-2026-11-23 lists both VOTE_ELECTRONIC_ROLLCALL and VOTE_ELECTRONIC
+    m = dec.get("decision_method") or []
+    return any(isinstance(x, str) and x.endswith("ROLLCALL") for x in (m if isinstance(m, list) else [m]))
+
+
 def _get(path: str, cache: bool = True, **params):
     params = {"format": "application/ld+json", **params}
     try:
@@ -176,8 +189,11 @@ def is_whole_text(dec: dict) -> bool:
     return r == "motion for a resolution" or "as a whole" in r or r.startswith(WHOLE_TEXT)
 
 
-def ingest_votes(conn: sqlite3.Connection, term: int, meps: dict[str, int], since: str | None = None) -> int:
-    """Ingest all plenary roll-call votes of a term. Returns number of vote events."""
+def ingest_votes(conn: sqlite3.Connection, term: int, meps: dict[str, int], since: str | None = None,
+                 failed: list[str] | None = None) -> int:
+    """Ingest all plenary roll-call votes of a term. Returns number of vote events.
+    Meetings that fail are skipped and listed in `failed`."""
+    failed = [] if failed is None else failed
     cz_mandates = conn.execute(
         "SELECT m.person_id, m.start_date, m.end_date FROM mandate m WHERE chamber='ep' AND term=?",
         (str(term),),
@@ -193,7 +209,15 @@ def ingest_votes(conn: sqlite3.Connection, term: int, meps: dict[str, int], sinc
                 continue
             # past meetings are immutable; re-fetch the last week to pick up late corrections
             cache = (date.fromisoformat(today) - date.fromisoformat(day)).days > 7
-            n += _ingest_meeting(conn, term, mtg, meps, cz_mandates, cache)
+            # one malformed meeting must not cost the whole term: skip it, report it at the end
+            conn.execute("SAVEPOINT meeting")
+            try:
+                n += _ingest_meeting(conn, term, mtg, meps, cz_mandates, cache)
+            except Exception as e:
+                conn.execute("ROLLBACK TO meeting")
+                log.exception("EP meeting %s skipped", mtg["activity_id"])
+                failed.append(f"{mtg['activity_id']}: {e!r}")
+            conn.execute("RELEASE meeting")
         conn.commit()
     return n
 
@@ -209,7 +233,7 @@ def _ingest_meeting(conn, term, mtg, meps, cz_mandates, cache) -> int:
             titles[_pid(dec)] = (_title(item), docs[0].rsplit("/", 1)[-1] if docs else None, item["activity_id"])
     n = 0
     for dec in _paged(f"meetings/{mid}/decisions", cache=cache):
-        if not dec.get("decision_method", "").endswith("ROLLCALL"):
+        if not is_rollcall(dec):
             continue
         vid = dec.get("notation_votingId") or dec["activity_id"]
         ev = f"ep:{vid}"
@@ -222,7 +246,7 @@ def _ingest_meeting(conn, term, mtg, meps, cz_mandates, cache) -> int:
             " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (ev, "ep", str(term), day, (dec.get("activity_start_date") or "")[11:19] or None, mid,
              dec.get("activity_order"), parent_title, _title(dec),
-             OUTCOME.get(dec.get("decision_outcome", "").rsplit("/", 1)[-1], "other"),
+             OUTCOME.get(_first(dec.get("decision_outcome")).rsplit("/", 1)[-1], "other"),
              dec.get("number_of_votes_favor"), dec.get("number_of_votes_against"),
              dec.get("number_of_votes_abstention"), dec.get("number_of_attendees"), doc,
              f"https://data.europarl.europa.eu/{dec['id']}",
@@ -256,6 +280,9 @@ def _ingest_meeting(conn, term, mtg, meps, cz_mandates, cache) -> int:
 def ingest(conn: sqlite3.Connection, term: int = 10, since: str | None = None) -> None:
     with Run(conn, f"ep{term}") as run:
         meps = ingest_meps(conn, term)
-        n = ingest_votes(conn, term, meps, since)
+        failed: list[str] = []
+        n = ingest_votes(conn, term, meps, since, failed)
         run.detail = f"{len(meps)} MEPs, {n} roll-call votes"
         log.info("EP%s: %s", term, run.detail)
+        if failed:  # the rest is committed and stays on the site; the run still reports the gap
+            raise RuntimeError(f"{len(failed)} EP meeting(s) skipped: " + "; ".join(failed))
