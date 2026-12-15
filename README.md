@@ -75,6 +75,14 @@ The HTTP cache (`data/cache`) is kept between runs with `actions/cache`, so
 only new EP meetings and the senators' feeds are downloaded again. The cache
 key changes every month, which forces a full refetch at least that often.
 
+senat.cz has rejected every request from GitHub Actions since 20 November
+2026. A Home Assistant app in `ha-apps/senate_fetch` runs the same Senate ingest
+from a home network each night and force-pushes the senat.cz archive to the
+`senate-data` branch; when the live fetch is rejected, `publish` replays the
+newer of that archive and its own cached one (`poliwiki senat --offline`). The
+run only goes red if the newest archive is more than a day old. Setup steps:
+[`ha-apps/senate_fetch/DOCS.md`](ha-apps/senate_fetch/DOCS.md).
+
 One-off repository setup: Settings → Pages → Source: **GitHub Actions**.
 Scheduled and `workflow_run` triggers only fire from the default branch (`main`).
 
