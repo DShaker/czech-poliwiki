@@ -1,0 +1,25 @@
+name: PoliWiki Senate fetch
+version: "1.0.0"
+slug: poliwiki_senate_fetch
+description: >-
+  Downloads senat.cz data for czech-poliwiki from the home network once per
+  start and pushes the archive to the repository's senate-data branch.
+url: https://github.com/DShaker/czech-poliwiki/tree/main/ha-apps/senate_fetch
+arch:
+  - aarch64
+  - amd64
+startup: application
+# Started by an automation each night; runs once and stops.
+boot: manual
+init: false
+homeassistant_api: true
+options:
+  repository: DShaker/czech-poliwiki
+  branch: senate-data
+  code_ref: main
+schema:
+  github_token: password
+  repository: str
+  branch: str
+  code_ref: str
+  notify_service: str?

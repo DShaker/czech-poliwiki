@@ -1,0 +1,4 @@
+# Lets Home Assistant install the apps in ha-apps/ straight from this
+# repository (Settings > Apps > App store > Repositories).
+name: Czech PoliWiki
+url: https://github.com/DShaker/czech-poliwiki

@@ -56,6 +56,14 @@ jobs:
           path: data/senat-archive
           key: senat-archive-${{ github.run_id }}
           restore-keys: senat-archive-
+      # The same archive fetched daily from a home network by the Home
+      # Assistant app in ha-apps/senate_fetch, pushed to the senate-data branch.
+      # Missing branch is fine: the cached archive is used alone.
+      - name: Senate archive from the home network
+        run: |
+          git clone -q --depth 1 -b senate-data "https://github.com/${{ github.repository }}.git" data/senat-home \
+            && rm -rf data/senat-home/.git && echo "senate-data fetched $(cat data/senat-home/FETCHED_AT)" \
+            || echo "No senate-data branch: using the cached archive only"
       # One source failing does not stop the others or the deploy: the failure
       # is annotated here, and the "report" job below fails the run so it
       # still shows red. Each failed source is listed in the job summary.
@@ -78,19 +86,29 @@ jobs:
             senat_fresh=true
             echo "senat_fresh=true" >> "$GITHUB_OUTPUT"
           else
-            echo "::error title=senat.cz unreachable::Live Senate ingest failed; replaying the last archived senat.cz run instead."
-            failed+=("senat (live)")
+            # replay the newer of the cached archive and the home-network one
+            stamp() { head -c 10 "$1/FETCHED_AT" 2>/dev/null || echo 0000-00-00; }
+            if [[ "$(stamp data/senat-home)" > "$(stamp data/senat-archive)" ]]; then
+              rm -rf data/senat-archive && mv data/senat-home data/senat-archive
+            fi
+            fetched=$(stamp data/senat-archive)
+            age=$(( ($(date -u +%s) - $(date -u -d "${fetched/0000-00-00/1970-01-01}" +%s)) / 86400 ))
+            if [ "$age" -le 1 ]; then
+              # a fresh home-network fetch is the normal state while Actions is blocked
+              echo "::notice title=senat.cz via home network::senat.cz rejects Actions; replaying the archive fetched $fetched."
+            else
+              echo "::error title=senat.cz unreachable::Live Senate ingest failed and the newest archive is from $fetched; replaying it."
+              failed+=("senat (live; archive from $fetched)")
+            fi
             source_step "senat (archive)" python -m poliwiki senat --offline
           fi
           source_step ep10 python -m poliwiki ep --term 10
           source_step photos python -m poliwiki photos
           {
             echo "### Ingest"
-            if [ ${#failed[@]} -eq 0 ]; then echo "All sources refreshed."; else
-              echo "Failed: ${failed[*]}"
-              if [ -z "${senat_fresh:-}" ] && [ -f data/senat-archive/FETCHED_AT ]; then
-                echo ""; echo "Senate data replayed from the archive fetched $(cat data/senat-archive/FETCHED_AT)"
-              fi
+            if [ ${#failed[@]} -eq 0 ]; then echo "All sources refreshed."; else echo "Failed: ${failed[*]}"; fi
+            if [ -z "${senat_fresh:-}" ] && [ -f data/senat-archive/FETCHED_AT ]; then
+              echo ""; echo "Senate data replayed from the archive fetched $(cat data/senat-archive/FETCHED_AT)"
             fi
           } >> "$GITHUB_STEP_SUMMARY"
           echo "failed=${failed[*]}" >> "$GITHUB_OUTPUT"
