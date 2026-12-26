@@ -1,0 +1,1074 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss version="2.0"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+
+<channel>
+<title xml:lang="cs-CZ">Senat.cz - hlasování: Mgr. Zuzana Ceralová Petrofová</title>
+<description xml:lang="cs-CZ">Oficiální RSS zdroj Senátu PČR, který zveřejňuje hlasování jednotlivých senátorek a senátorů</description>
+<link>https://www.senat.cz/senatori/</link>
+<atom:link href="https://www.senat.cz/senatori/hlasovani_rss.php?pid=492" rel="self" type="application/rss+xml" />
+<language>cs-CZ</language>
+<webMaster>webmaster@senat.cz (Webmaster KS)</webMaster>
+<managingEditor>brejchaj@senat.cz (Jan Brejcha)</managingEditor>
+<pubDate>Sat, 26 Dec 2026 00:30:50 GMT</pubDate>
+<ttl>360</ttl>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599999</guid>
+<title xml:lang="cs-CZ">16 - 3 - 50 - 16/16 - Návrh usnesení Senátu o nezbytnosti těsné spolupráce se spojenci v časech ruské agrese proti Ukrajině a o významu podpory napadené Ukrajiny</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">50 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 22:22:43 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599998</guid>
+<title xml:lang="cs-CZ">16 - 3 - 49 - 16/16 - Návrh usnesení Senátu o nezbytnosti těsné spolupráce se spojenci v časech ruské agrese proti Ukrajině a o významu podpory napadené Ukrajiny</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">49 - 1.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 22:22:09 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599997</guid>
+<title xml:lang="cs-CZ">16 - 3 - 48 - 16/16 - Návrh usnesení Senátu o nezbytnosti těsné spolupráce se spojenci v časech ruské agrese proti Ukrajině a o významu podpory napadené Ukrajiny</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">48 - určení zpravodaje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 22:04:48 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599996</guid>
+<title xml:lang="cs-CZ">16 - 3 - 47 - 10/16 - Návrh zákona o jednorázovém příspěvku důchodci v roce 2027 a o změně zákona č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a některých dalších zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">47 - doprovodné usnesení - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 21:49:28 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599995</guid>
+<title xml:lang="cs-CZ">16 - 3 - 46 - 10/16 - Návrh zákona o jednorázovém příspěvku důchodci v roce 2027 a o změně zákona č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a některých dalších zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">46 - pověřuje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 21:48:58 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599994</guid>
+<title xml:lang="cs-CZ">16 - 3 - 45 - 10/16 - Návrh zákona o jednorázovém příspěvku důchodci v roce 2027 a o změně zákona č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a některých dalších zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">45 - vrátit PS - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 21:47:47 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599993</guid>
+<title xml:lang="cs-CZ">16 - 3 - 44 - 10/16 - Návrh zákona o jednorázovém příspěvku důchodci v roce 2027 a o změně zákona č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a některých dalších zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">44 - 1.pozměňovací návrh - zdržela se; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 21:47:15 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599992</guid>
+<title xml:lang="cs-CZ">16 - 3 - 43 - 10/16 - Návrh zákona o jednorázovém příspěvku důchodci v roce 2027 a o změně zákona č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a některých dalších zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">43 - 1.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 21:46:37 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599991</guid>
+<title xml:lang="cs-CZ">16 - 3 - 42 - 10/16 - Návrh zákona o jednorázovém příspěvku důchodci v roce 2027 a o změně zákona č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a některých dalších zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">42 - zamítnout - pro; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 21:45:30 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599990</guid>
+<title xml:lang="cs-CZ">16 - 3 - 41 - 10/16 - Návrh zákona o jednorázovém příspěvku důchodci v roce 2027 a o změně zákona č. 155/1995 Sb., o důchodovém pojištění, ve znění pozdějších předpisů, a některých dalších zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">41 - schválit - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 21:44:59 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599989</guid>
+<title xml:lang="cs-CZ">16 - 3 - 40 - 7/16 - Návrh zákona, kterým se mění zákon č. 326/2004 Sb., o rostlinolékařské péči a o změně některých souvisejících zákonů, ve znění pozdějších předpisů, a některé další zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">40 - pověřuje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 19:38:46 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599988</guid>
+<title xml:lang="cs-CZ">16 - 3 - 39 - 7/16 - Návrh zákona, kterým se mění zákon č. 326/2004 Sb., o rostlinolékařské péči a o změně některých souvisejících zákonů, ve znění pozdějších předpisů, a některé další zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">39 - vrátit PS - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 19:37:44 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599987</guid>
+<title xml:lang="cs-CZ">16 - 3 - 38 - 7/16 - Návrh zákona, kterým se mění zákon č. 326/2004 Sb., o rostlinolékařské péči a o změně některých souvisejících zákonů, ve znění pozdějších předpisů, a některé další zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">38 - 3.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 19:36:42 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599986</guid>
+<title xml:lang="cs-CZ">16 - 3 - 37 - 7/16 - Návrh zákona, kterým se mění zákon č. 326/2004 Sb., o rostlinolékařské péči a o změně některých souvisejících zákonů, ve znění pozdějších předpisů, a některé další zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">37 - 2.pozměňovací návrh - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 19:35:41 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599985</guid>
+<title xml:lang="cs-CZ">16 - 3 - 36 - 7/16 - Návrh zákona, kterým se mění zákon č. 326/2004 Sb., o rostlinolékařské péči a o změně některých souvisejících zákonů, ve znění pozdějších předpisů, a některé další zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">36 - 1.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 19:33:51 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599984</guid>
+<title xml:lang="cs-CZ">16 - 3 - 35 - 3. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">35 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:17:21 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599983</guid>
+<title xml:lang="cs-CZ">16 - 3 - 34 - 22/16 - Změna v orgánech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">34 - volí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:15:49 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599982</guid>
+<title xml:lang="cs-CZ">16 - 3 - 33 - 22/16 - Změna v orgánech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">33 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:15:15 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599981</guid>
+<title xml:lang="cs-CZ">16 - 3 - 32 - 22/16 - Změna v orgánech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">32 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:14:23 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599980</guid>
+<title xml:lang="cs-CZ">16 - 3 - 31 - 21/16 - Pravidla hospodaření senátorských klubů pro rok 2027</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">31 - schválit - zdržela se; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:10:03 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599979</guid>
+<title xml:lang="cs-CZ">16 - 3 - 30 - 21/16 - Pravidla hospodaření senátorských klubů pro rok 2027</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">30 - určení zpravodaje - zdržela se; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:08:53 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599978</guid>
+<title xml:lang="cs-CZ">16 - 3 - 29 - Návrh na prodloužení lhůty pro projednání senátního návrhu zákona senátorů Zdeňka Hraby, Jana Holáska a dalších, kterým se mění zákon č. 273/2008 Sb., o Policii České republiky, ve znění pozdějších předpisů, zákon č. 553/1991 Sb., o obecní policii, ve znění pozdějších předpisů, zákon č. 251/2016 Sb., o některých přestupcích, ve znění pozdějších předpisů, a zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů (senátní tisk č. 300) ve výborech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">29 - schválit - zdržela se; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:05:19 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599977</guid>
+<title xml:lang="cs-CZ">16 - 3 - 28 - Návrh na prodloužení lhůty pro projednání návrhu senátního návrhu zákona senátora Tomáše Třetiny, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů (senátní tisk č. 285) ve výborech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">28 - schválit - zdržela se; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 18:02:29 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599976</guid>
+<title xml:lang="cs-CZ">16 - 3 - 27 - 286/15 - Souhrnná publikace - zpráva o činnosti a hospodaření Energetického regulačního úřadu a Národní zpráva Energetického regulačního úřadu o elektroenergetice a plynárenství v České republice v roce 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">27 - vzít na vědomí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:58:37 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599975</guid>
+<title xml:lang="cs-CZ">16 - 3 - 26 - 286/15 - Souhrnná publikace - zpráva o činnosti a hospodaření Energetického regulačního úřadu a Národní zpráva Energetického regulačního úřadu o elektroenergetice a plynárenství v České republice v roce 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">26 - souhlas s účastí - zdržela se; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:45:58 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599974</guid>
+<title xml:lang="cs-CZ">16 - 3 - 25 - 3. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">25 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:44:07 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599973</guid>
+<title xml:lang="cs-CZ">16 - 3 - 24 - 3. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">24 - procedurální návrh - zdržela se; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:43:25 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599972</guid>
+<title xml:lang="cs-CZ">16 - 3 - 23 - 9/16 - Návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">23 - pověřuje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:40:25 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599971</guid>
+<title xml:lang="cs-CZ">16 - 3 - 22 - 9/16 - Návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">22 - vrátit PS - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:39:28 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599970</guid>
+<title xml:lang="cs-CZ">16 - 3 - 21 - 9/16 - Návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">21 - 2.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:38:41 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599969</guid>
+<title xml:lang="cs-CZ">16 - 3 - 20 - 9/16 - Návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">20 - 1.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 17:38:04 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599968</guid>
+<title xml:lang="cs-CZ">16 - 3 - 19 - 9/16 - Návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">19 - zamítnout - zdržela se; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 17:30:53 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599967</guid>
+<title xml:lang="cs-CZ">16 - 3 - 18 - 9/16 - Návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">18 - schválit - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 17:30:20 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599966</guid>
+<title xml:lang="cs-CZ">16 - 3 - 17 - 9/16 - Návrh zákona, kterým se mění zákon č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">17 - schválit - zdržela se; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 17:29:19 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599965</guid>
+<title xml:lang="cs-CZ">16 - 3 - 16 - 278/15 - Fiskálně-strukturální plán České republiky pro období 2027 až 2030</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">16 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 16:31:12 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599964</guid>
+<title xml:lang="cs-CZ">16 - 3 - 15 - 278/15 - Fiskálně-strukturální plán České republiky pro období 2027 až 2030</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">15 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 16:30:29 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599963</guid>
+<title xml:lang="cs-CZ">16 - 3 - 14 - 278/15 - Fiskálně-strukturální plán České republiky pro období 2027 až 2030</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">14 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 16:29:42 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599962</guid>
+<title xml:lang="cs-CZ">16 - 3 - 13 - 278/15 - Fiskálně-strukturální plán České republiky pro období 2027 až 2030</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">13 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 16:28:22 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599961</guid>
+<title xml:lang="cs-CZ">16 - 3 - 12 - 278/15 - Fiskálně-strukturální plán České republiky pro období 2027 až 2030</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">12 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 16:27:30 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599960</guid>
+<title xml:lang="cs-CZ">16 - 3 - 11 - 278/15 - Fiskálně-strukturální plán České republiky pro období 2027 až 2030</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">11 - vzít na vědomí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 16:26:31 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599959</guid>
+<title xml:lang="cs-CZ">16 - 3 - 10 - N 216/15 - Návrh SMĚRNICE(en) Evropského parlamentu a Rady o uznávání kvalifikací státních příslušníků třetích zemí</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">10 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 14:11:49 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599958</guid>
+<title xml:lang="cs-CZ">16 - 3 - 9 - 8/16 - Návrh zákona, kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony v souvislosti s podporou vyváženého zastoupení žen a mužů ve vedoucích orgánech některých emitentů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">9 - zamítnout - pro; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 12:37:05 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599957</guid>
+<title xml:lang="cs-CZ">16 - 3 - 8 - 8/16 - Návrh zákona, kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony v souvislosti s podporou vyváženého zastoupení žen a mužů ve vedoucích orgánech některých emitentů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">8 - schválit - zdržela se; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 16 Dec 2026 12:36:36 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599956</guid>
+<title xml:lang="cs-CZ">16 - 3 - 7 - N 210/15 - Návrh nařízení Evropského parlamentu a Rady k zajištění odpovědnosti a důvěryhodnosti digitálních prostorů na internetu (EU KIDS ACT)</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">7 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 11:33:37 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599955</guid>
+<title xml:lang="cs-CZ">16 - 3 - 6 - 293/15 - Vládní návrh, kterým se předkládá Parlamentu České republiky k vyslovení souhlasu s vystoupením České republiky z mezinárodní organizace kosmických telekomunikací Intersputnik a výpově mezinárodních smluv souvisejících s členstvím České republiky v této organizaci</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">6 - dát souhlas k ratifikaci - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 10:58:30 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599954</guid>
+<title xml:lang="cs-CZ">16 - 3 - 5 - 12/16 - Informace vlády ČR o výsledcích mimořádného zasedání Evropské rady, které se konalo ve dnech 26. - 27. listopadu 2026</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">5 - vzít na vědomí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 10:52:17 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599953</guid>
+<title xml:lang="cs-CZ">16 - 3 - 4 - 3. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">4 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 10:30:15 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599952</guid>
+<title xml:lang="cs-CZ">16 - 3 - 3 - 3. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">3 - schválení pořadu - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 09:15:38 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599951</guid>
+<title xml:lang="cs-CZ">16 - 3 - 2 - 3. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">2 - změna pořadu - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 09:14:44 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599950</guid>
+<title xml:lang="cs-CZ">16 - 3 - 1 - 3. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">1 - určení ověřovatelů - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 16 Dec 2026 09:07:01 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599949</guid>
+<title xml:lang="cs-CZ">16 - 2 - 50 - 309/15 - Návrh zákona, kterým se mění zákon č. 592/1992 Sb., o pojistném na veřejné zdravotní pojištění, ve znění pozdějších předpisů, zákon č. 551/1991 Sb., o Všeobecné zdravotní pojišťovně České republiky, ve znění pozdějších předpisů, a zákon č. 280/1992 Sb., o resortních, oborových, podnikových a dalších zdravotních pojišťovnách, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">50 - doprovodné usnesení - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 19:34:09 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599948</guid>
+<title xml:lang="cs-CZ">16 - 2 - 49 - 309/15 - Návrh zákona, kterým se mění zákon č. 592/1992 Sb., o pojistném na veřejné zdravotní pojištění, ve znění pozdějších předpisů, zákon č. 551/1991 Sb., o Všeobecné zdravotní pojišťovně České republiky, ve znění pozdějších předpisů, a zákon č. 280/1992 Sb., o resortních, oborových, podnikových a dalších zdravotních pojišťovnách, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">49 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 19:33:14 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599947</guid>
+<title xml:lang="cs-CZ">16 - 2 - 48 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">48 - pověřuje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 18:52:47 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599946</guid>
+<title xml:lang="cs-CZ">16 - 2 - 47 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">47 - vrátit PS - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 18:51:25 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599945</guid>
+<title xml:lang="cs-CZ">16 - 2 - 46 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">46 - 6.pozměňovací návrh - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 18:50:31 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599944</guid>
+<title xml:lang="cs-CZ">16 - 2 - 45 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">45 - 5.pozměňovací návrh - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 18:49:42 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599943</guid>
+<title xml:lang="cs-CZ">16 - 2 - 44 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">44 - 4.pozměňovací návrh - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 18:48:41 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599942</guid>
+<title xml:lang="cs-CZ">16 - 2 - 43 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">43 - 3.pozměňovací návrh - zdržela se; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 18:47:25 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599941</guid>
+<title xml:lang="cs-CZ">16 - 2 - 42 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">42 - 2.pozměňovací návrh - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 18:46:21 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599940</guid>
+<title xml:lang="cs-CZ">16 - 2 - 41 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">41 - 1.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 18:45:03 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599939</guid>
+<title xml:lang="cs-CZ">16 - 2 - 40 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">40 - zamítnout - pro; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 18:37:51 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599938</guid>
+<title xml:lang="cs-CZ">16 - 2 - 39 - 308/15 - Návrh zákona o digitální ekonomice a o změně některých souvisejících zákonů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">39 - schválit - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 18:37:20 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599937</guid>
+<title xml:lang="cs-CZ">16 - 2 - 38 - K 208/15 - Sdělení Komise Evropskému Parlamentu, Radě, Evropské centrální bance, Evropskému hospodářskému a sociálnímu výboru a Výboru regionů Konkurenceschopnost bankovního sektoru a jednotný bankovní trh</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">38 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 17:34:30 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599936</guid>
+<title xml:lang="cs-CZ">16 - 2 - 37 - N 197/15 - Návrh směrnice Rady, kterou se mění směrnice 2003/49/ES, 2009/133/ES, 2011/96/EU, (EU) 2016/1164, (EU) 2017/1852, (EU) 2025/50, pokud jde o zjednodušení rámce Unie pro přímé zdanění a podporu růstu a konkurenceschopnosti Evropské unie</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">37 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 17:27:42 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599935</guid>
+<title xml:lang="cs-CZ">16 - 2 - 36 - N 196/15 - Návrh směrnice Rady o správní spolupráci v oblasti daní (přepracované znění)</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">36 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 17:20:42 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599934</guid>
+<title xml:lang="cs-CZ">16 - 2 - 35 - Návrh na zpětvzetí senátního návrhu zákona, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů /sněmovní tisk 171/</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">35 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 17:11:08 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599933</guid>
+<title xml:lang="cs-CZ">16 - 2 - 34 - 280/15 - Výroční zpráva Českého rozhlasu o činnosti a hospodaření Českého rozhlasu za rok 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">34 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 17:07:52 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599932</guid>
+<title xml:lang="cs-CZ">16 - 2 - 33 - 280/15 - Výroční zpráva Českého rozhlasu o činnosti a hospodaření Českého rozhlasu za rok 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">33 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 17:07:20 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599931</guid>
+<title xml:lang="cs-CZ">16 - 2 - 32 - 280/15 - Výroční zpráva Českého rozhlasu o činnosti a hospodaření Českého rozhlasu za rok 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">32 - vzít na vědomí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 17:06:43 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599930</guid>
+<title xml:lang="cs-CZ">16 - 2 - 31 - 280/15 - Výroční zpráva Českého rozhlasu o činnosti a hospodaření Českého rozhlasu za rok 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">31 - souhlas s účastí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 16:23:05 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599929</guid>
+<title xml:lang="cs-CZ">16 - 2 - 30 - 2. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">30 - procedurální návrh - proti; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 16:20:57 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599928</guid>
+<title xml:lang="cs-CZ">16 - 2 - 29 - 4/16 - Návrh usnesení Senátu k účasti reprezentačních týmů Ruské federace v ledním hokeji na soutěžích v ČR a k ochraně integrity českého sportu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">29 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 16:02:17 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599927</guid>
+<title xml:lang="cs-CZ">16 - 2 - 28 - 4/16 - Návrh usnesení Senátu k účasti reprezentačních týmů Ruské federace v ledním hokeji na soutěžích v ČR a k ochraně integrity českého sportu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">28 - určení zpravodaje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 15:42:34 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599926</guid>
+<title xml:lang="cs-CZ">16 - 2 - 27 - Návrh na prodloužení lhůty pro projednání návrhu senátního návrhu zákona senátorů Hany Kordové Marvanové, Heleny Pešatové, Evy Rajchmanové, Věry Procházkové, Jiřího Voseckého, Václava Lásky a dalších senátorů, kterým se mění zákon č. 89/2012 Sb., občanský zákoník, ve znění pozdějších předpisů, a zákon č. 292/2013 Sb., o zvláštních řízeních soudních, ve znění pozdějších předpisů (senátní tisk č. 242) ve výborech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">27 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 15:33:26 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599925</guid>
+<title xml:lang="cs-CZ">16 - 2 - 26 - N 215/15 - Návrh nařízení Evropského parlamentu a Rady o veřejných zakázkách a koncesích, kterým se zrušují směrnice 2014/23/EU, 2014/24/EU a 2014/25/EU a mění nařízení (ES) č. 1370/2007, (EU) 2023/1542, (EU) 2024/1157, (EU) 2024/1252, (EU) 2024/1735, (EU) 2024/1781, (EU) 2024/2847, (EU) 2024/3110 a (EU) 2025/40 a směrnice 2008/98/ES, (EU) 2019/882, (EU) 2022/2381, (EU) 2023/1791 a (EU) 2024/1760 (akt o veřejných zakázkách)</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">26 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 15:29:32 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599924</guid>
+<title xml:lang="cs-CZ">16 - 2 - 25 - 304/15 - Návrh zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">25 - pověřuje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 15:16:07 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599923</guid>
+<title xml:lang="cs-CZ">16 - 2 - 24 - 304/15 - Návrh zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">24 - vrátit PS - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 15:14:42 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599922</guid>
+<title xml:lang="cs-CZ">16 - 2 - 23 - 304/15 - Návrh zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">23 - 2.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 15:13:52 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599921</guid>
+<title xml:lang="cs-CZ">16 - 2 - 22 - 304/15 - Návrh zákona, kterým se mění zákon č. 73/2012 Sb., o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech, ve znění pozdějších předpisů, a další související předpisy</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">22 - 1.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 15:12:57 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599920</guid>
+<title xml:lang="cs-CZ">16 - 2 - 21 - 303/15 - Návrh zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">21 - pověřuje - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 14:57:25 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599919</guid>
+<title xml:lang="cs-CZ">16 - 2 - 20 - 303/15 - Návrh zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">20 - vrátit PS - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 14:55:52 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599918</guid>
+<title xml:lang="cs-CZ">16 - 2 - 19 - 303/15 - Návrh zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">19 - 2.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 14:54:58 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599917</guid>
+<title xml:lang="cs-CZ">16 - 2 - 18 - 303/15 - Návrh zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">18 - 1.pozměňovací návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 14:53:59 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599916</guid>
+<title xml:lang="cs-CZ">16 - 2 - 17 - 303/15 - Návrh zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">17 - zamítnout - pro; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 14:46:17 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599915</guid>
+<title xml:lang="cs-CZ">16 - 2 - 16 - 303/15 - Návrh zákona, kterým se mění zákon č. 542/2020 Sb., o výrobcích s ukončenou životností, ve znění pozdějších předpisů, a další související zákony</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">16 - schválit - proti; Senát odhlasoval: Návrh byl zamítnut</description>
+<pubDate>Wed, 25 Nov 2026 14:45:29 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599914</guid>
+<title xml:lang="cs-CZ">16 - 2 - 15 - 307/15 - Návrh zákona o některých povinnostech souvisejících s opravou výrobku a o změně zákona č. 634/1992 Sb., o ochraně spotřebitele, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">15 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 14:03:20 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599913</guid>
+<title xml:lang="cs-CZ">16 - 2 - 14 - 306/15 - Návrh zákona, kterým se mění zákon č. 634/1992 Sb., o ochraně spotřebitele, ve znění pozdějších předpisů, a zákon č. 89/2012 Sb., občanský zákoník, ve znění pozdějších předpisů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">14 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 13:54:02 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599912</guid>
+<title xml:lang="cs-CZ">16 - 2 - 13 - 305/15 - Návrh zákona o určování provozoven a jmenování zástupců některých poskytovatelů služeb za účelem shromaž ování elektronických důkazů v trestním řízení</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">13 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 13:44:38 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599911</guid>
+<title xml:lang="cs-CZ">16 - 2 - 12 - 2. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">12 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 13:39:01 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599910</guid>
+<title xml:lang="cs-CZ">16 - 2 - 11 - 5/16 - Změny v orgánech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">11 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 12:13:06 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599909</guid>
+<title xml:lang="cs-CZ">16 - 2 - 10 - 5/16 - Změny v orgánech Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">10 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 12:11:20 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599908</guid>
+<title xml:lang="cs-CZ">16 - 2 - 9 - 5/16 - Volba členky Organizačního výboru</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">9 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 12:03:22 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599907</guid>
+<title xml:lang="cs-CZ">16 - 2 - 8 - Vyslovení souhlasu Senátu se zřízením podvýborů výborů Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">8 - vyslovit souhlas - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 11:54:48 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599906</guid>
+<title xml:lang="cs-CZ">16 - 2 - 7 - 2/16 - Informace vlády ČR o pozicích vlády a programu mimořádného zasedání Evropské rady, které se koná ve dnech 26. - 27. listopadu 2026</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">7 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 11:40:02 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599905</guid>
+<title xml:lang="cs-CZ">16 - 2 - 6 - 2. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">6 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 10:43:36 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599904</guid>
+<title xml:lang="cs-CZ">16 - 2 - 5 - 1/16 - Informace vlády ČR o výsledcích neformálního zasedání hlav států a předsedů vlád členských států EU, které se konalo dne 13. listopadu 2026</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">5 - vzít na vědomí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 10:41:54 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599903</guid>
+<title xml:lang="cs-CZ">16 - 2 - 4 - 277/15 - Zpráva Nejvyššího státního zastupitelství o činnosti státního zastupitelství za rok 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">4 - vzít na vědomí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 10:16:38 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599902</guid>
+<title xml:lang="cs-CZ">16 - 2 - 3 - 277/15 - Zpráva Nejvyššího státního zastupitelství o činnosti státního zastupitelství za rok 2025</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">3 - souhlas s účastí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 09:12:22 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599901</guid>
+<title xml:lang="cs-CZ">16 - 2 - 2 - 2. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">2 - schválení pořadu - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 09:11:06 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599900</guid>
+<title xml:lang="cs-CZ">16 - 2 - 1 - 2. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">1 - určení ověřovatelů - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Wed, 25 Nov 2026 09:04:54 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599899</guid>
+<title xml:lang="cs-CZ">16 - 1 - 19 - Volba členů stálých delegací Parlamentu České republiky do meziparlamentních organizací za Senát</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">19 - volí - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 14:56:32 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599898</guid>
+<title xml:lang="cs-CZ">16 - 1 - 18 - Volba členů stálých delegací Parlamentu České republiky do meziparlamentních organizací za Senát</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">18 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 14:53:00 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599897</guid>
+<title xml:lang="cs-CZ">16 - 1 - 17 - Stanovení počtu senátorů ve stálých delegacích Parlamentu České republiky do meziparlamentních organizací</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">17 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 14:51:32 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599896</guid>
+<title xml:lang="cs-CZ">16 - 1 - 16 - Ustavení komisí Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">16 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 14:06:50 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599895</guid>
+<title xml:lang="cs-CZ">16 - 1 - 15 - Ustavení komisí Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">15 - procedurální návrh - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 14:02:30 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599894</guid>
+<title xml:lang="cs-CZ">16 - 1 - 14 - Potvrzení volby předsedů výborů Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">14 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 14:00:25 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599893</guid>
+<title xml:lang="cs-CZ">16 - 1 - 13 - Ustavení výborů Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">13 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 12:46:18 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599892</guid>
+<title xml:lang="cs-CZ">16 - 1 - 12 - Stanovení počtu členů výborů Senátu a komisí Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">12 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 12:39:03 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599891</guid>
+<title xml:lang="cs-CZ">16 - 1 - 11 - Zřízení výborů Senátu a komisí Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">11 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 12:34:43 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599890</guid>
+<title xml:lang="cs-CZ">16 - 1 - 10 - 1. schůze Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">10 - určení ověřovatelů - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 12:27:07 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599889</guid>
+<title xml:lang="cs-CZ">16 - 1 - 9 - Stanovení počtu ověřovatelů a schválení návrhu na jejich nominaci</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">9 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 12:25:52 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599888</guid>
+<title xml:lang="cs-CZ">16 - 1 - 8 - Potvrzení volby předsedy Mandátového a imunitního výboru</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">8 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 12:23:10 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599887</guid>
+<title xml:lang="cs-CZ">16 - 1 - 7 - Schválení zasedacího pořádku</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">7 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 11:00:25 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599886</guid>
+<title xml:lang="cs-CZ">16 - 1 - 6 - Stanovení počtu místopředsedů Senátu</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">6 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 10:13:22 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599885</guid>
+<title xml:lang="cs-CZ">16 - 1 - 5 - Ustavení Mandátového a imunitního výboru</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">5 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 09:38:43 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599884</guid>
+<title xml:lang="cs-CZ">16 - 1 - 4 - Zřízení Mandátového a imunitního výboru a stanovení počtu jeho členů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">4 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 09:36:26 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+<item>
+<guid isPermaLink="false">SENAT_PCR_H24599883</guid>
+<title xml:lang="cs-CZ">16 - 1 - 3 - Informace předsedy volební komise o ustavení volební komise a o volbě jejích funkcionářů</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/hlasa?O=16&#38;ID=492</link>
+<description xml:lang="cs-CZ">3 - schválit - pro; Senát odhlasoval: Návrh byl přijat</description>
+<pubDate>Thu, 19 Nov 2026 09:34:58 GMT</pubDate>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+</channel>
+</rss>
